@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAFoodFight's icon: an ice cream cone melting on a sunny lawn while a cream pie and a tomato fly past it,
+       with speed lines, in our own colours. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ac8ff"/>
+      <stop offset="1" stop-color="#b8ecff"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ad040"/>
+      <stop offset="1" stop-color="#2a8a20"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#sky)"/>
+    <path d="M0 176 Q128 156 256 176 L256 256 L0 256 Z" fill="url(#lawn)"/>
+    <!-- the cone -->
+    <g stroke="#3a1c08" stroke-width="4" stroke-linejoin="round">
+      <path d="M140 124 L196 124 L168 222 Z" fill="#e8a850"/>
+      <path d="M150 140 L186 140 M156 160 L180 160 M162 180 L174 180" fill="none" stroke="#b0702a" stroke-width="4"/>
+      <path d="M134 126 Q130 92 168 84 Q206 92 202 126 Q196 136 186 128 Q178 140 168 130 Q158 140 150 128 Q140 136 134 126 Z" fill="#ffd8e8"/>
+      <circle cx="168" cy="78" r="10" fill="#e8203a"/>
+    </g>
+    <!-- a drip -->
+    <path d="M150 128 Q148 146 152 150 Q156 146 154 128 Z" fill="#ffd8e8"/>
+    <!-- the flying pie, with speed lines -->
+    <g stroke-linecap="round">
+      <path d="M20 84 L58 84 M14 104 L50 104 M26 124 L56 124" stroke="#ffffff" stroke-width="7"/>
+    </g>
+    <g stroke="#3a1c08" stroke-width="4" stroke-linejoin="round">
+      <ellipse cx="94" cy="104" rx="38" ry="16" fill="#c8782a"/>
+      <path d="M58 100 Q60 76 94 74 Q128 76 130 100 Q118 92 106 100 Q94 90 82 100 Q70 92 58 100 Z" fill="#ffffff"/>
+    </g>
+    <!-- a tomato coming the other way -->
+    <circle cx="70" cy="190" r="17" fill="#ff3a2a" stroke="#3a1c08" stroke-width="4"/>
+    <path d="M64 175 L70 180 L77 174" fill="none" stroke="#2a8a20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M96 186 L118 184 M98 198 L116 198" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#2a7aa8" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
